@@ -83,3 +83,4 @@ if st.button("Predict My Carbon Footprint"):
     st.markdown("- Switch to renewable energy sources")
     st.markdown("- Reduce meat consumption")
     st.markdown("- Recycle consistently and buy fewer new clothes")
+
